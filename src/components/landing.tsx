@@ -24,11 +24,11 @@ const Landing = () => {
           Hello, <br /> My Name is Naufal <br /> I&apos;m a{" "}
           <TypeAnimation
             sequence={[
-              "Computer Science Student",
+              "Computer Science Graduate",
               1000,
-              "Web-Developer",
+              "Data and AI Enthusiast",
               1000,
-              "Machine Learning Engineer",
+              "AI Engineer",
               1000,
             ]}
             wrapper="span"

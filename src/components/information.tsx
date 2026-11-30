@@ -11,7 +11,7 @@ const Information = () => {
     <div className="col-span-4 flex justify-center group transition-all duration-500">
       <div className="relative w-44 h-44 md:w-72 md:h-72 rounded-full overflow-hidden animate-spin-slow transition-transform duration-500 group-hover:scale-105">
         <Image
-          src="/Information/my_photo.png"
+          src="/Information/my_photo.jpg"
           alt="my_photo"
           height="300"
           width="300"
@@ -27,10 +27,7 @@ const Information = () => {
       </h2>
 
       <p className="text-md sm:text-xl py-6 sm:py-0 px-4 sm:px-10 leading-relaxed font-sans text-[#CFE5FF]">
-        I am a third-year Informatics undergraduate student at Universitas Diponegoro. 
-        I am interested in problem-solving through programming and am continuously learning 
-        about software engineering development. Additionally, I have a strong interest in 
-        machine learning and am eager to explore its applications and advancements.
+        I am a Informatics graduate from Diponegoro University with strong interest and hands-on experience in machine learning, deep learning, and data analytics. Experienced in data preprocessing, model development, evaluation, and deployment using Python-based AI frameworks. Passionate about building impactful data-driven solutions with strong analytical and problem-solving skill.
       </p>
 
       <div className="mt-4 sm:mt-8 px-4 sm:px-10 flex justify-center sm:justify-start">

@@ -6,13 +6,19 @@ import { HoverEffect } from "@/components/ui/card-hover-effect";
 export const item1 = [
   {
     id : 1,
-    time : "August 2024 - Now",
-    description1: "RESEARCH ASSISTANT - Prajanto Wahyu Adi, M.Kom",
-    description2:
-      "I work as a research assistant, helping my lecturer conduct Machine Learning experiments with the goal of publishing in academic journals. My tasks include data preprocessing, model building, hyperparameter tuning, and feature selection",
+    time : "September 2026 - Now",
+    description1: "Officer Development Program (IT) - Bank BTN",
+    description2: "",
   },
   {
     id : 2,
+    time : "August 2024 - March 2026",
+    description1: "RESEARCH ASSISTANT - Prajanto Wahyu Adi, M.Kom",
+    description2:
+      "Performed data preprocessing, cleaning, feature selection, and data visualization to support research-based data analysis projects, Developed and optimized Machine Learning and Deep Learning models through hyperparameter tuning and model evaluation, Built end-to-end AI solutions including model deployment using Flask and Streamlit, Assisted academic research activities in Data Science and Artificial Intelligence projects, and Published 2 academic journal papers in the field of Data Science and AI.",
+  },
+  {
+    id : 3,
     time : "January 2025 - February 2025",
     description1: "WEB-DEVELOPER INTERN - Politeknik Pekerjaan Umum",
     description2:

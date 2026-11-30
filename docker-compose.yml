@@ -1,0 +1,28 @@
+# mysql
+# adminer
+# myapps
+
+services :
+  mysql:
+    image: mariadb:latest
+    restart: always
+    environment:
+      - MARIADB_USER=root
+      - MARIADB_ROOT_PASSWORD=root
+    volumes:
+      - data_mysql:/var/lib/mysql
+
+  adminer:
+    image: adminer
+    restart: always
+    ports:
+      - 8080:8080
+
+  myapps:
+    build: .
+    ports:
+      - 2002:3000
+    restart: always
+
+volumes:
+  data_mysql:
